@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PowerFit Gym</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header and Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                <img src="assets/powerfit-logo.png" alt="PowerFit Gym Logo">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#trainers">Trainers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="themeBtn" class="btn">🌙 Theme</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="small-heading">Start strong, stay consistent</p>
+                <h2>Build Your Fitness Journey With PowerFit Gym</h2>
+                <p>
+                    A friendly gym for beginners, students, and anyone who wants
+                    to get stronger with proper guidance.
+                </p>
+               <button id="joinBtn" class="btn">
+    Join PowerFit
+</button>
+<p id="joinMessage"></p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+    <div class="section-title">
+        <h2>BMI Calculator</h2>
+    </div>
+
+    <div class="contact-form">
+        <input type="number" id="height" placeholder="Height (cm)">
+        <input type="number" id="weight" placeholder="Weight (kg)">
+
+        <button id="bmiBtn" class="btn">
+            Calculate BMI
+        </button>
+
+        <h3 id="bmiResult"></h3>
+    </div>
+</section>
+<section class="section-padding">
+    <div class="section-title">
+        <h2>Membership Calculator</h2>
+    </div>
+    <div class="contact-form">
+        <select id="plan">
+            <option value="1000">Basic</option>
+            <option value="2000">Standard</option>
+            <option value="3000">Premium</option>
+        </select>
+        <h3 id="planPrice">
+            Price: ₹1000/month
+        </h3>
+    </div>
+</section>
+        <!-- About Gym Section -->
+        <section class="about section-padding" id="about">
+            <div class="section-title">
+                <h2>About Our Gym</h2>
+                <p>Simple training, helpful trainers, and a comfortable space to begin.</p>
+            </div>
+
+            <div class="about-wrapper">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=900&q=80" alt="Gym equipment area">
+                </div>
+
+                <div class="about-text">
+                    <h3>Fitness Made Easy For Everyone</h3>
+                    <p>
+                        PowerFit Gym is designed for people who are just starting
+                        their fitness journey. We focus on clean workout plans,
+                        safe exercise form, and motivation that feels realistic.
+                    </p>
+                    <p>
+                        Our gym includes strength machines, cardio equipment,
+                        personal coaching, and group sessions in a neat dark-themed
+                        workout space.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section-padding" id="services">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>Choose what matches your current fitness goal.</p>
+            </div>
+
+            <div class="service-grid">
+                <article class="service-card">
+                    <h3>Weight Training</h3>
+                    <p>Beginner-friendly strength training with basic equipment and guided form.</p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Cardio Zone</h3>
+                    <p>Treadmills, cycles, and simple stamina workouts for daily fitness.</p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Personal Training</h3>
+                    <p>One-to-one coaching for students who want focused workout support.</p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Diet Guidance</h3>
+                    <p>Basic meal advice to support muscle gain, fat loss, and healthy habits.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Pricing Plans Section -->
+        <section class="pricing section-padding" id="pricing">
+            <div class="section-title">
+                <h2>Pricing Plans</h2>
+                <p>Affordable plans for beginners and regular gym members.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <article class="price-card">
+                    <h3>Basic</h3>
+                    <p class="price">INR 1000<span>/month</span></p>
+                    <ul>
+                        <li>Gym access</li>
+                        <li>Cardio equipment</li>
+                        <li>Locker facility</li>
+                    </ul>
+                    <a href="#contact" class="outline-btn">Join Now</a>
+                </article>
+
+                <article class="price-card featured">
+                    <h3>Standard</h3>
+                    <p class="price">INR 2000<span>/month</span></p>
+                    <ul>
+                        <li>Gym access</li>
+                        <li>Cardio and weights</li>
+                        <li>Weekly trainer support</li>
+                    </ul>
+                    <a href="#contact" class="btn">Join Now</a>
+                </article>
+
+                <article class="price-card">
+                    <h3>Premium</h3>
+                    <p class="price">INR 3000<span>/month</span></p>
+                    <ul>
+                        <li>All gym facilities</li>
+                        <li>Personal training</li>
+                        <li>Diet guidance</li>
+                    </ul>
+                    <a href="#contact" class="outline-btn">Join Now</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Trainers Section -->
+        <section class="trainers section-padding" id="trainers">
+            <div class="section-title">
+                <h2>Meet Our Trainers</h2>
+                <p>Friendly coaches who help you learn the basics correctly.</p>
+            </div>
+
+            <div class="trainer-grid">
+                <article class="trainer-card">
+                    <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=700&q=80" alt="Trainer Daniel">
+                    <h3>Ramesh Gupta</h3>
+                    <p>Strength Coach</p>
+                </article>
+
+                <article class="trainer-card">
+                    <img src="https://t3.ftcdn.net/jpg/05/62/09/28/360_F_562092860_mWJBNRqTg4rarfoJaSdkaLlfy1dkrP33.jpg" alt="Trainer Priya">
+                    <h3>Priya Sharma</h3>
+                    <p>Fitness Trainer</p>
+                </article>
+
+                <article class="trainer-card">
+                    <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=700&q=80" alt="Trainer Marcus">
+                    <h3>Simran Kaur</h3>
+                    <p>Cardio Specialist</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section-padding" id="contact">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Have a question? Send us a message or visit the gym.</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p><strong>Address:</strong> 24 Fitness Street, Downtown</p>
+                    <p><strong>Phone:</strong> +1 234 567 8901</p>
+                    <p><strong>Email:</strong> hello@powerfitgym.com</p>
+                    <p><strong>Timing:</strong> Mon - Sat, 6:00 AM - 10:00 PM</p>
+                </div>
+
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" aria-label="Your Name">
+                    <input type="email" placeholder="Your Email" aria-label="Your Email">
+                    <textarea rows="5" placeholder="Your Message" aria-label="Your Message"></textarea>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <p>&copy; 2026 PowerFit Gym. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
